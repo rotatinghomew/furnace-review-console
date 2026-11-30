@@ -7,13 +7,13 @@
 运行已有资料与环境检查：
 
 ```sh
-python3 -m unittest discover -p "test_*.py" -v
+python3 -m unittest discover -s tests -v
 ```
 
 用虚拟认证器生成登记与断言的原始资料。虚拟凭据随首次捕获创建，原始数据为标准 Base64，凭据标识遵从 WebAuthn。
 
 ```sh
-python3 test_authenticator.py field-1 synthetic-review
+python3 -m tests.test_authenticator field-1 synthetic-review
 ```
 
 `credential_id` 对应本次登记，`public_key_der` 是浏览器导出的 SPKI，`origin` 为本次本机页面来源。运行间端口可能改变。登记资料与台位在场证明来自不同来源，后者见 `site_claims`。数据不含已经发布的复核意见。
