@@ -1,0 +1,81 @@
+{
+  "time_zone": "UTC",
+  "workplace": "display-east",
+  "crew": [
+    {
+      "account": "field-1",
+      "person": "P471",
+      "position": "field",
+      "from": "02:00",
+      "until": "05:00"
+    },
+    {
+      "account": "engineer-a",
+      "person": "P472",
+      "position": "remote",
+      "terminal": "office-a",
+      "from": "01:00",
+      "until": "06:00"
+    },
+    {
+      "account": "field-2",
+      "person": "P473",
+      "position": "field",
+      "from": "04:30",
+      "until": "08:00"
+    },
+    {
+      "account": "engineer-other",
+      "person": "P471",
+      "position": "remote",
+      "terminal": "office-b",
+      "from": "01:00",
+      "until": "07:00"
+    }
+  ],
+  "revisions": [
+    {
+      "case": "observation-8",
+      "revision": 1,
+      "temperature": [
+        977,
+        982,
+        981
+      ],
+      "draft": "维持观测"
+    },
+    {
+      "case": "observation-8",
+      "revision": 2,
+      "temperature": [
+        977,
+        992,
+        981
+      ],
+      "draft": "另取样品核对"
+    }
+  ],
+  "site_claims": [
+    {
+      "station": "display-east",
+      "issuer": "floor-east",
+      "account": "field-1",
+      "from": "03:30",
+      "until": "04:45"
+    },
+    {
+      "station": "display-east",
+      "issuer": "floor-east",
+      "account": "field-2",
+      "from": "04:42",
+      "until": "06:00"
+    },
+    {
+      "station": "display-west",
+      "issuer": "floor-west",
+      "account": "field-2",
+      "from": "03:00",
+      "until": "04:00"
+    }
+  ]
+}
